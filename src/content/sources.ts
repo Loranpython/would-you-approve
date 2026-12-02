@@ -69,7 +69,7 @@ const list: SourceRef[] = [
   {
     id: 'success-when',
     file: H, pdfPage: 45, slide: '105-106',
-    topic: 'When to assess success (at handover, after one year, later), and reasons for defining success criteria up front.',
+    topic: 'When to assess success (at handover, after one year, after three years or every year), and reasons for defining success criteria up front.',
     verification: 'verified-against-handout',
   },
   {
@@ -153,7 +153,7 @@ const list: SourceRef[] = [
   {
     id: 'float',
     file: H, pdfPage: 98, slide: '225',
-    topic: 'Calculating float/slack in the network (shown as LS - ES in the worked example).',
+    topic: 'Calculating float/slack in the network. The worked example shows each activity\'s slack in the node, which equals LS - ES.',
     verification: 'verified-against-handout',
   },
 

@@ -48,6 +48,10 @@ export const TEACHERS = {
 export const CREDIT =
   'Developed by Group 35 for TPK5100 Applied Project Management.';
 
+/** Shown under Sources and credits, directly below the credit line. */
+export const AI_DISCLOSURE =
+  'The proposal text and code were drafted with AI assistance (Claude Code). The project group specified the case and the claims, and checked all content against the lecture handouts.';
+
 export const NOT_ENDORSED =
   'A student prototype. It is not an official NTNU resource, and its model answers are not official course answers.';
 

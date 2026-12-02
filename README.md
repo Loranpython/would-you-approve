@@ -10,6 +10,8 @@ The prototype is derived from the findings and recommendations of our group's in
 
 **Developed by Group 35 for TPK5100 Applied Project Management.**
 
+The proposal text and code were drafted with AI assistance (Claude Code). The project group specified the case and the claims, and checked all content against the lecture handouts.
+
 This is a student prototype, not an official NTNU resource. Its model answers are not official course answers.
 
 ## Running it

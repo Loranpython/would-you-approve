@@ -218,7 +218,7 @@ describe('site-wide wording', () => {
   it('labels the proposal accurately, here and in the README and report drafts', () => {
     for (const c of CASES) {
       expect(c.proposal.note).toBe(
-        'Simulated proposal with deliberately chosen strengths and errors, prepared by the project group.',
+        'Simulated proposal with deliberately chosen strengths and errors. Drafted with AI assistance and reviewed by the project group.',
       );
     }
     // REPORT_DRAFTS.md is kept locally only (not in the repository), so check it when present.
@@ -229,11 +229,11 @@ describe('site-wide wording', () => {
     for (const t of [text, docs]) expect(t).not.toMatch(/not (the )?output (from|of) (a|any) real AI|written by the project group/i);
   });
 
-  it('does not say how the site was built (the group will add its own note later)', () => {
-    const readme = readFileSync('README.md', 'utf8');
-    for (const t of [text, readme]) {
-      expect(t).not.toMatch(/claude|with AI assistance|drafted with AI|written with AI|AI-assisted|code written/i);
-    }
+  it('states that the site was built with AI assistance, on the About page and in the README', () => {
+    const disclosure =
+      'The proposal text and code were drafted with AI assistance (Claude Code). The project group specified the case and the claims, and checked all content against the lecture handouts.';
+    expect(about.AI_DISCLOSURE).toBe(disclosure);
+    expect(readFileSync('README.md', 'utf8')).toContain(disclosure);
   });
 
   it('includes the agreed credit lines', () => {

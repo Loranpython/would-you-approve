@@ -1,4 +1,4 @@
-import { CREDIT, INTRO, NOT_ENDORSED, RESEARCH, SITE_SUBTITLE, SITE_TITLE, SOURCE_NOTE, TEACHERS } from '../content/about';
+import { AI_DISCLOSURE, CREDIT, INTRO, NOT_ENDORSED, RESEARCH, SITE_SUBTITLE, SITE_TITLE, SOURCE_NOTE, TEACHERS } from '../content/about';
 import { CASES } from '../content/cases';
 import { formatSource, SOURCES } from '../content/sources';
 import { caseOf, taskOf, taskStatus } from '../state/progress';
@@ -110,6 +110,7 @@ export function AboutPage() {
         <p>
           <strong>{CREDIT}</strong>
         </p>
+        <p>{AI_DISCLOSURE}</p>
       </section>
     </main>
   );
