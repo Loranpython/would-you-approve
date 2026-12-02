@@ -142,7 +142,7 @@ Other changes:
 - **Teacher note:** now says the activity "sends no data anywhere; a single-file version also works offline".
 - **Task 5:** the scope-reduction option now says "IT operations staff".
 - **Task 6:** the better proposal now says "one semester after launch", matching Task 2 and the challenge.
-- **Credits:** the site and README no longer mention how the site was built. The credit line reads "Developed by Group 35 for TPK5100 Applied Project Management." The group will add its own note on the About page later.
+- **Credits (resolved 02/12/2026):** for a while, the site and README did not mention how the site was built. This is resolved: the site (proposal note and Sources and credits) and the README now state that the proposal text and code were drafted with AI assistance (Claude Code), consistent with the final report. The credit line still reads "Developed by Group 35 for TPK5100 Applied Project Management."
 
 **Second case.** The content model and navigation support more cases. Each case is a folder such as `src/content/coursehub/` that exports one `CaseStudy` and is listed in `src/content/cases.ts`. Links take the form `#/case/<id>/…`, and saved progress is stored per case. Only CourseHub is built.
 
